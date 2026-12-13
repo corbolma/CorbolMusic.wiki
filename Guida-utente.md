@@ -36,6 +36,7 @@ Durante la riproduzione le note si colorano e lo spartito scorre da solo. Dal me
 - usare il SoundFont integrato **GeneralUser GS** (scaricato al primo uso) o un **SoundFont personale** (`.sf2`)
 - mandare le note a un'**uscita MIDI**: il sintetizzatore di Windows, VirtualMIDISynth, una tastiera o un expander
 - attivare o spegnere l'**esecuzione espressiva**: accenti metrici, piccole variazioni di dinamica e tempo, legato di archi e fiati, pedale del pianoforte, strumenti nello stereo. Vale per l'ascolto e il WAV; spartito, MusicXML e `.mid` restano come scritti.
+- far **cantare le parole** (righe `w:`): le legge una voce di Windows e CorbolMusic la intona sulle note, anche nel WAV. La prima volta ci vuole qualche secondo. Se la voce del brano è un coro, chi canta prende il suo posto; gli altri strumenti la raddoppiano. *Voce che canta* sceglie quale usare: quella giusta è nella lingua del testo. Serve un SoundFont (non l'uscita MIDI); lezione e registrazione restano con gli strumenti.
 
 Il **mixer** ha un cursore di volume per ogni voce: si sente subito e viene scritto nel brano.
 
@@ -78,6 +79,7 @@ Menu **Esporta**:
 - **ABC**, il testo del brano
 - **Stampa** (Ctrl+P)
 - **WAV**, con lo stesso suono che senti, normalizzato a -1 dB
+- **MP3** (256 kbps), lo stesso suono in un file circa 6 volte più piccolo, per mandarlo o metterlo sul telefono. Lo codifica Windows (Media Foundation)
 - **MIDI** (Ctrl+E), per una DAW o una tastiera
 
 ## App Corbol
